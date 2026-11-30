@@ -411,6 +411,49 @@ main.out{opacity:0}
  .cl-hd .lgx{font-size:64px}
 }
 
+
+/* ===== celular: ajustes finos ===== */
+@media (max-width:760px){
+ .olha{padding:12vh 0 8vh}
+ .olha .pre{font-size:44px}
+ .olha .stagew{margin-top:2vh;height:62vw}
+ .olha .word{font-size:43vw;padding-left:var(--gut)}
+ .olha .f1{left:44%;top:-4vw;width:30vw}
+ .olha .f2{right:3%;top:16vw;width:24vw}
+ .olha .meta{flex-direction:column;align-items:flex-start;gap:6px;padding-top:4vh}
+ .teia{min-height:0;padding:10vh var(--gut) 0}
+ .teia .top{margin-bottom:0}
+ .teia .stg{position:relative;height:118vw;margin:4vh calc(var(--gut)*-1) 0}
+ .teia .nd{width:21vw;animation:none}
+ .teia .nd span{display:none}
+ .teia .ctr{width:40vw}
+ .teia .txt{position:relative;left:auto;right:auto;bottom:auto;padding:4vh 0 10vh;background:none;font-size:24px}
+ .pt .cp{flex-direction:column;gap:2px}
+ .pt .cp span{font-size:16px}
+ .pf{padding:12vh var(--gut) 4vh}
+ .r3,.r1{margin-bottom:5vh}
+ .cover{height:64vh}
+ .b-pair.v figure:first-child,.b-pair.vw figure:first-child{grid-column:1/7!important}
+ .b-pair.v figure:nth-child(2),.b-pair.vw figure:nth-child(2){grid-column:7/13!important;margin-top:8vh!important}
+ .b-pair.v,.b-pair.vw{column-gap:10px}
+ .b-trio45{grid-template-columns:1fr 1fr}
+ .b-trio45 figure:nth-child(3){grid-column:1/-1}
+ .chip{font-size:8.2vw}
+ .ctp{min-height:auto;padding-bottom:12vh}
+ .ctp .chips{margin-top:8vh}
+ .ft{padding:12vh var(--gut) 8vh}
+ .mag .tp{padding:8vh var(--gut) 8vh}
+ .mag .row2{flex-direction:column;align-items:flex-start;gap:5vh}
+ .mag .ins{width:46vw}
+ .sp-t{padding:10vh var(--gut) 4vh!important}
+ .sp-m{padding:2vh var(--gut) 10vh}
+ .songs{padding:10vh var(--gut) 8vh}
+ .songs figure:nth-child(even){margin-top:5vh}
+ .sr{padding:2.6vh var(--gut)}
+ .cl-hd{padding-top:110px}
+ .cnames .tr{font-size:52px}
+}
+
 /* faixa colorida de vídeo */
 .band{display:grid;grid-template-columns:1.4fr 1fr;min-height:92vh;background:#A9C2D8}
 .band .v{position:relative;overflow:hidden}
@@ -752,10 +795,12 @@ function home(){const t=T(),h=H(),pt=L==='pt';
 <section class="marq"><div class="tr">${[...D.clients,...D.clients].map(([id,n])=>`<img src="a/lc-${id}.png" alt="${n}">`).join('')}</div></section>
 <section class="teia" id="teia">
   <div class="eye"></div>
-  <svg class="ln" id="teiasv">${TEIA.map(([id,x,y])=>`<line data-for="${id}" data-x1="50" data-y1="48" data-x2="${x}" data-y2="${y}" pathLength="1"/>`).join('')}${TEIA.map(([id,x,y],k)=>{const n=TEIA[(k+3)%TEIA.length];return `<line class="g" data-x1="${x}" data-y1="${y}" data-x2="${n[1]}" data-y2="${n[2]}" pathLength="1"/>`}).join('')}</svg>
   <div class="top">${srch('ty-teia','white')}</div>
+  <div class="stg">
+  <svg class="ln" id="teiasv">${TEIA.map(([id,x,y])=>`<line data-for="${id}" data-x1="50" data-y1="48" data-x2="${x}" data-y2="${y}" pathLength="1"/>`).join('')}${TEIA.map(([id,x,y],k)=>{const n=TEIA[(k+3)%TEIA.length];return `<line class="g" data-x1="${x}" data-y1="${y}" data-x2="${n[1]}" data-y2="${n[2]}" pathLength="1"/>`}).join('')}</svg>
   ${TEIA.map(([id,x,y,m],k)=>{const c=byId(id);return `<a class="nd" href="#${id}" data-id="${id}" style="left:${x}%;top:${y}%;--p:${c.paper};animation-delay:${-k*.9}s">${/\.webp$/.test(m)?img(m,c.title):vid(m)}<span>${c.title}</span></a>`}).join('')}
   <div class="ctr"><span class="lgx"><img src="a/lg12.webp" alt="psiu" class="on"></span></div>
+  </div>
   <p class="txt rv">${D.about[L].branding.replace(/^([^.]+\.)/,'<b>$1</b>')}</p>
 </section>
 <section class="pf">
@@ -954,7 +999,7 @@ function bind(){
     a.addEventListener('pointerenter',()=>{t=setInterval(()=>{n=(n+1)%SV.length;i.style.setProperty('--lgimg',`url(a/lg${SV[n]}.webp)`)},130)});a.addEventListener('pointerleave',()=>clearInterval(t))});
   typer($('#ty-pf'),D.cases.map(c=>`${c.title}  ${tx(c.sub)}`));
   typer($('#ty-teia'),L==='pt'?['pra onde você olha','nós te ajudamos a dar nome às coisas','o branding de verdade é sobre conexão']:['where do you look','we help you give names to things','real branding is about connection']);
-  const te=$('#teia');if(te){const sv=$('#teiasv',te);const draw=()=>{const W=te.clientWidth,Hh=te.clientHeight;sv.setAttribute('viewBox',`0 0 ${W} ${Hh}`);$$('line',sv).forEach(l=>{l.setAttribute('x1',l.dataset.x1*W/100);l.setAttribute('x2',l.dataset.x2*W/100);l.setAttribute('y1',l.dataset.y1*Hh/100);l.setAttribute('y2',l.dataset.y2*Hh/100)})};draw();addEventListener('resize',draw);new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){te.classList.add('in');o.disconnect()}}),{threshold:.25}).observe(te);
+  const te=$('#teia');if(te){const sv=$('#teiasv',te);const draw=()=>{const st=$('.stg',te),bx=getComputedStyle(st).position==='relative'?st:te;const W=bx.clientWidth,Hh=bx.clientHeight;sv.setAttribute('viewBox',`0 0 ${W} ${Hh}`);$$('line',sv).forEach(l=>{l.setAttribute('x1',l.dataset.x1*W/100);l.setAttribute('x2',l.dataset.x2*W/100);l.setAttribute('y1',l.dataset.y1*Hh/100);l.setAttribute('y2',l.dataset.y2*Hh/100)})};draw();addEventListener('resize',draw);new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){te.classList.add('in');o.disconnect()}}),{threshold:.25}).observe(te);
     $$('.nd',te).forEach(n=>{n.onmouseenter=()=>$$(`line[data-for="${n.dataset.id}"]`,te).forEach(l=>l.classList.add('hot'));n.onmouseleave=()=>$$('line.hot',te).forEach(l=>l.classList.remove('hot'))})}
   $$('.rail').forEach(rl=>{let down=false,sx,sl,moved=false;rl.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;moved=false;sx=e.clientX;sl=rl.scrollLeft;rl.classList.add('drag')});
     addEventListener('pointermove',e=>{if(!down)return;const d=e.clientX-sx;if(Math.abs(d)>4)moved=true;rl.scrollLeft=sl-d});
