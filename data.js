@@ -2,7 +2,7 @@
    Regra: textos tirados da apresentação "Pra onde você olha". Nada inventado. */
 window.PSIU = {
   contact: {
-    email: "psiu.agency@gmail.com",
+    email: "joaogabriel@psiuagency.com",
     phone: "(31) 99672-0011",
     wa: "https://wa.me/5531996720011",
     ig: "https://instagram.com/psiu.agency",
@@ -102,54 +102,38 @@ window.PSIU = {
       cover: "a/mg_capa.webp", thumb: "a/n_m_tb2.webp", hero: "a/n_m_tb2", tri: ["a/n_m_tb1", "a/n_m_tb2", "a/n_m_tb1"],
       deck: "loco",
       did: {
-        pt: ["clipe “Tudo Bem”: produção e direção criativa", "sessões ao vivo do disco", "tráfego pago", "peças para mídia", "planejamento de redes sociais"],
-        en: ["“Tudo Bem” music video: production and creative direction", "live album sessions", "paid traffic", "media assets", "social media planning"]
+        pt: ["peças gráficas em vídeo", "produção audiovisual da audição de lançamento do disco “Fluxo Natural”", "tráfego pago"],
+        en: ["graphic pieces in video", "film production for the launch listening session of the album “Fluxo Natural”", "paid traffic"]
       },
-      blocks: [
-        { t: "text", pt: "Fluxo Natural, sexto álbum de estúdio da Maglore, lançado pela LOCO Records em 14 de agosto de 2026.",
-          en: "Fluxo Natural, Maglore's sixth studio album, released by LOCO Records on 14 August 2026." },
-        { t: "vtrio45", items: ["a/n_m_tb1", "a/n_m_tb2", "a/n_m_tb3"], cap: { pt: "Tudo Bem, Fluxo Natural.", en: "Tudo Bem, Fluxo Natural." } },
-        { t: "type", lines: ["A MAGLORE", "ESTÁ EM", "TODOS OS", "LUGARES", "ESCUTE", "FLUXO NATURAL"] },
-        { t: "yt", id: "xAFOQQkmCuE", poster: "a/mg_capa.webp",
-          title: { pt: "Tudo Bem", en: "Tudo Bem" },
-          note: { pt: "Clipe oficial de “Tudo Bem”, feito pela psiu dentro da campanha de lançamento da LOCO Records com a psiu.", en: "Official music video for “Tudo Bem”, made by psiu as part of the release campaign run by LOCO Records and psiu." },
-          credits: [
-            ["produção e direção criativa", "production and creative direction", "psiu"],
-            ["direção", "director", "Pedro Borba"],
-            ["roteiro", "script", "Pedro Borba e Milena Moura"],
-            ["com", "starring", "Rafael Bonesi"],
-            ["ideia original", "original idea", "Teago Oliveira"]
-          ] }
-      ],
+      blocks: [],
       credits: [
         ["artista", "artist", "Maglore: Teago Oliveira, Lucas Gonçalves, Felipe Dieder, Lelo Brandão"],
-        ["selo", "label", "LOCO Records"],
-        ["produção musical", "music production", "Otávio Bonazzi, Teago Oliveira e Maglore"]
+        ["selo", "label", "LOCO Records"]
       ]
     },
 
     {
       id: "itzzy", color: "#F4D2D8", paper: "#F4D2D8", ink: "#C4122F",
       title: "ITZZY",
-      sub: { pt: "Flower Flirt", en: "Flower Flirt" },
+      sub: { pt: "", en: "" },
       cat: { pt: "marca de acessórios", en: "accessories brand" },
       year: "2026",
       cover: "a/iz_22351.webp", thumb: "a/iz_18451.webp", hero: "a/v_iz_close2",
       deck: { pt: "Com a psiu, toda campanha da ITZZY ganhou narrativa e significado.", en: "With psiu, every ITZZY campaign gained narrative and meaning." },
       did: {
-        pt: ["planejamento de redes sociais", "peças gráficas", "reposicionamento de marca", "estratégia de lançamentos e venda", "roteiro e edição de criativos"],
-        en: ["social media planning", "graphic pieces", "brand repositioning", "launch and sales strategy", "ad scripting and editing"]
+        pt: ["direção criativa de campanhas", "planejamento de redes sociais", "peças gráficas", "reposicionamento de marca", "estratégia de lançamentos e venda", "roteiro e edição de criativos"],
+        en: ["creative direction of campaigns", "social media planning", "graphic pieces", "brand repositioning", "launch and sales strategy", "ad scripting and editing"]
       },
       blocks: [
-        { t: "text", pt: "Assinamos a estratégia de posicionamento, conteúdo e redes sociais da ITZZY traduzindo a linguagem visual da marca em presença digital consistente e em números que comprovam o resultado.",
-          en: "We sign ITZZY's positioning, content and social strategy, translating the brand's visual language into a consistent digital presence and into numbers that prove the result." },
+        { t: "text", pt: "Assinamos a estratégia de posicionamento, conteúdo e redes sociais da ITZZY criando e traduzindo a linguagem visual da marca em presença digital consistente e em números que comprovam o resultado.",
+          en: "We sign ITZZY's positioning, content and social strategy, creating and translating the brand's visual language into a consistent digital presence and into numbers that prove the result." },
         { t: "img", src: "a/iz_22351.webp", w: "tall-right" },
         { t: "text", pt: "Entendemos que o posicionamento antigo não fazia mais sentido. E os números indicaram que pegamos a direção certa.",
           en: "We understood the old positioning no longer made sense. And the numbers showed we took the right direction." },
         { t: "vpair", a: "a/v_iz_aneis", b: "a/v_iz_close2" },
         { t: "label", pt: "Campanha: Is life too boring in the city?", en: "Campaign: Is life too boring in the city?" },
-        { t: "text", pt: "A partir da proposta de conceito visual da coleção “Flower Flirt” entramos com roteirização audiovisual e estratégia coerente para a campanha.",
-          en: "Starting from the visual concept of the “Flower Flirt” collection, we came in with film scripting and a coherent strategy for the campaign." },
+        { t: "text", pt: "A partir da proposta de conceito visual da coleção “Flower Flirt” entramos com direção da campanha, roteirização audiovisual e estratégia coerente.",
+          en: "Starting from the visual concept of the “Flower Flirt” collection, we came in with campaign direction, film scripting and a coherent strategy." },
         { t: "trio", items: ["a/iz_0072.webp", "a/iz_0100.webp", "a/iz_2076.webp"] },
         { t: "video", src: "a/v_iz_3t1", w: "tall" },
         { t: "text", pt: "Atualizamos o visual da ITZZY, transformando acessórios em objetos de desejo dentro do feed. Design que realmente funciona e comunica a personalidade da marca.",
@@ -157,10 +141,6 @@ window.PSIU = {
         { t: "pair", a: "a/iz_01501.webp", b: "a/iz_18451.webp" },
         { t: "quote", pt: "No último ano os melhores números, de engajamento real e orgânico da marca, foram atingidos a partir da criação da psiu.",
           en: "In the last year, the brand's best numbers of real, organic engagement were reached after psiu came in." },
-        { t: "vpair", a: "a/v_iz_asmr", b: "a/v_iz_buque" },
-        { t: "img", src: "a/iz_00091.webp", w: "half-left" },
-        { t: "label", pt: "Black November", en: "Black November" },
-        { t: "vpair", a: "a/n_iz_champ", b: "a/n_iz_paete" }
       ],
       credits: []
     },
@@ -174,8 +154,8 @@ window.PSIU = {
       cover: "a/it_10.webp", thumb: "a/it_10.webp", hero: "a/j_dorinana",
       deck: { pt: "Campanha pro álbum “Catatau” de Ítallo França.", en: "Campaign for Ítallo França's album “Catatau”." },
       did: {
-        pt: ["clipes Dorinana e Última Roupa: direção criativa e produção", "planejamento de redes sociais", "produção de conteúdo", "cobertura em ações presenciais", "roteiro", "tráfego pago"],
-        en: ["Dorinana and Última Roupa videos: creative direction and production", "social media planning", "content production", "coverage of live events", "scripting", "paid traffic"]
+        pt: ["planejamento de redes sociais", "produção de conteúdo", "cobertura em ações presenciais", "roteiro", "tráfego pago"],
+        en: ["social media planning", "content production", "coverage of live events", "scripting", "paid traffic"]
       },
       blocks: [
         { t: "text", pt: "Destrinchando o universo musical de Ítallo França, acompanhamos o lançamento mais importante da sua carreira até aqui, com a missão de ampliar o alcance de suas músicas por meio de plataformas digitais e redes sociais.",
@@ -204,23 +184,16 @@ window.PSIU = {
       sub: { pt: "P-A", en: "P-A" },
       cat: { pt: "decoradora de evento", en: "event decorator" },
       year: "2026",
-      cover: "a/j_pa_design.webp", thumb: "a/pa_21_069.webp", hero: "a/j_pa_design",
+      cover: "a/pa_21_069.webp", thumb: "a/pa_21_069.webp", hero: "a/v_pa_9411",
       deck: { pt: "Não queremos que Patrícia Andrade seja mais uma no meio de tantos. Seu trabalho é único, sua comunicação também deve ser.", en: "We don't want Patrícia Andrade to be one more among many. Her work is unique, her communication should be too." },
       did: {
-        pt: ["documentário e filme de design: produção e direção criativa", "cobertura real time dos processos e montagens", "peças gráficas", "planejamento redes sociais", "estratégia de posicionamento e venda"],
-        en: ["documentary and design film: production and creative direction", "real-time coverage of process and set-up", "graphic pieces", "social media planning", "positioning and sales strategy"]
+        pt: ["planejamento de redes sociais", "estratégia e posicionamento de marca", "cobertura real time dos processos de montagem", "acompanhamento de campanhas e produções", "desenvolvimento de estampas"],
+        en: ["social media planning", "brand strategy and positioning", "real-time coverage of set-up processes", "follow-up of campaigns and productions", "print development"]
       },
       blocks: [
         { t: "text", pt: "Respeitando o lado artístico, sensível e sustentável que existe por trás de cada decoração de P-A, assumimos uma comunicação que reflete a preciosidade de seu trabalho.",
           en: "Honouring the artistic, sensitive and sustainable side behind every P-A decoration, we took on a communication that reflects how precious her work is." },
-        { t: "label", pt: "Filme de design", en: "Design film" },
-        { t: "text", pt: "Um filme sobre decoração feito com a própria paisagem: os espaços de Patrícia Andrade, as flores e o verde vivo, encenados como uma orquestra.", en: "A film on decoration made with the landscape itself: Patrícia Andrade's spaces, flowers and living green, staged as one orchestra." },
-        { t: "video", src: "a/j_pa_design", w: "full" },
         { t: "text", pt: "Fugimos do modelo que o mercado de decoração e eventos costuma seguir.", en: "We ran away from the model the decoration and events market usually follows." },
-        { t: "label", pt: "Documentário", en: "Documentary" },
-        { t: "text", pt: "Um curta documental sobre a trajetória de Patrícia Andrade, contada pelos seus espaços e nas suas próprias palavras.", en: "A short documentary on Patrícia Andrade's trajectory, told through her spaces and in her own words." },
-        { t: "video", src: "a/j_pa_doc", w: "full" },
-        { t: "vpair", a: "a/j_pa1", b: "a/j_pa2", wide: true },
         { t: "quote", pt: "Em um mundo onde a noiva é a decoradora de tantas histórias e festas, no seu próprio casamento não seria diferente.",
           en: "In a world where the bride has decorated so many stories and parties, her own wedding would be no different." },
         { t: "text", pt: "Para compor o universo do casal e a grandiosidade do evento, desenvolvemos estampas do zero que estiveram presentes em diversos elementos da festa.",
@@ -236,35 +209,26 @@ window.PSIU = {
     {
       id: "bebe", color: "#CCDBEC", paper: "#CCDBEC", ink: "#1E3BB3",
       title: "Bebé",
-      sub: { pt: "Ano do Cavalo", en: "Ano do Cavalo" },
+      sub: { pt: "Dissolução", en: "Dissolução" },
       cat: { pt: "selo e gravadora de música · LOCO Records", en: "record label · LOCO Records" },
       year: "2026",
       cover: "a/j_bebe.webp", thumb: "a/n_b_conceito.webp", hero: "a/j_bebe",
       deck: "loco",
       did: {
-        pt: ["visuais do disco: direção criativa e produção", "cenografia e produção de set", "quadro 1 música 1 look", "divulgação do show de lançamento no SESC"],
-        en: ["album visuals: creative direction and production", "set design and production", "1 song 1 look series", "launch show promotion at SESC"]
+        pt: ["marketing", "direção criativa", "direção de arte", "produção executiva"],
+        en: ["marketing", "creative direction", "art direction", "executive production"]
       },
       blocks: [
-        { t: "text", pt: "Uma sala pastoral construída dentro do estúdio, com grama, moringas de barro e uma mesa sozinha, onde a música é tocada ao vivo.", en: "A pastoral room built inside the studio, with grass, clay jugs and a lone table, where the music is played live." },
+        { t: "text", pt: "Para construir o universo íntimo e indomável de Bebé nós trouxemos a imprevisibilidade da natureza para dentro do studio. Uma direção de arte para a música acontecer ao vivo.", en: "To build Bebé's intimate, untamed universe we brought the unpredictability of nature into the studio. Art direction for the music to happen live." },
         { t: "video", src: "a/j_bebe", w: "full" },
         { t: "vpair", a: "a/j_bebe2", b: "a/j_bebe3", wide: true },
-        { t: "label", pt: "1 música 1 look", en: "1 song 1 look" },
         { t: "songs", items: [["a/n_b_ceu", "Compartilhando o céu"], ["a/n_b_dissol", "Dissolução"], ["a/n_b_semter", "Sem ter que me explicar"], ["a/n_b_evapora", "Evapora lágrima"]] },
         { t: "vpair", a: "a/n_b_conceito", b: "a/n_b_cavalo" },
-        { t: "video", src: "a/n_b_danca", w: "tall45" },
-        { t: "setlist", title: { pt: "Cronograma set · Bebé by psiu · 03.09", en: "Set schedule · Bebé by psiu · 03.09" }, rows: [
-          ["8h", { pt: "chegada equipe vídeo · montar luz", en: "video crew arrives · lighting" }],
-          ["9h30", { pt: "chegada equipe psiu · cenário", en: "psiu crew arrives · set" }],
-          ["12h", { pt: "chegada Bebé · instrumentos, áudio, looks", en: "Bebé arrives · instruments, audio, looks" }],
-          ["ato 1", { pt: "Compartilhando o céu · Ano do cavalo · Dissolução · Sem ter que me explicar", en: "Compartilhando o céu · Ano do cavalo · Dissolução · Sem ter que me explicar" }],
-          ["ato 2", { pt: "Se tocar com Ana Karina Sebastião · Sobrenome de nenhum lugar com Felipe", en: "Se tocar with Ana Karina Sebastião · Sobrenome de nenhum lugar with Felipe" }],
-          ["19h", { pt: "término previsto", en: "planned wrap" }]
-        ] }
+        { t: "video", src: "a/n_b_danca", w: "tall45" }
       ],
       credits: [
         ["vídeo", "video", "Matheus Rabello"],
-        ["participações", "guests", "Ana Karina Sebastião, Felipe"],
+        ["participação", "guest", "Felipe"],
         ["selo", "label", "LOCO Records"]
       ]
     },
