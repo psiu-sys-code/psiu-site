@@ -192,7 +192,7 @@ main.out{opacity:0}
 .mag .ph .pc{position:absolute;left:var(--gut);bottom:3vh;z-index:2;color:#fff;font-size:11px;letter-spacing:.09em;text-transform:uppercase;font-weight:500}
 @media (max-width:860px){.mag{grid-template-columns:1fr}.mag .ph{min-height:80vh;order:-1}.mag .cols{columns:1}}
 
-/* 1 música 1 look */
+/* bebé: músicas */
 .songs{padding:12vh var(--gut) 10vh;background:#A9C2D8}
 .songs .hd2{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:6vh}
 .songs h2{font-size:clamp(48px,7vw,130px)}
@@ -450,7 +450,7 @@ main.out{opacity:0}
  .b-pair.v,.b-pair.vw{column-gap:10px}
  .b-trio45{grid-template-columns:1fr 1fr}
  .b-trio45 figure:nth-child(3){grid-column:1/-1}
- .chip{font-size:8.2vw}
+ .chip{font-size:6.6vw}
  .ctp{min-height:auto;padding-bottom:12vh}
  .ctp .chips{margin-top:8vh}
  .ft{padding:12vh var(--gut) 8vh}
@@ -537,6 +537,7 @@ main.out{opacity:0}
 /* ============ CASE ============ */
 .case-top{background:var(--c);padding:110px var(--gut) 8vh}
 .case-top .krow{display:flex;gap:28px;color:rgba(17,17,17,.7)}
+@media (max-width:760px){.case-top .krow{display:block}.case-top .krow>*{display:inline}.case-top .krow>*+*{margin-left:18px}.read,.mag .cols,.win .bd{text-align:left}}
 .ctit{font-size:clamp(80px,15vw,270px);margin:8vh 0 2vh}
 .csub{font-size:clamp(24px,2.6vw,44px);font-weight:300;letter-spacing:-.03em;margin-left:calc(clamp(80px,15vw,270px)*.045)}
 .deck{margin:8vh 0 0 auto;max-width:440px}
@@ -824,13 +825,13 @@ function home(){const t=T(),h=H(),pt=L==='pt';
 <section class="pf">
   <div class="pf-hd"><h2 class="big rv">${t.nav.work}</h2>${srch('ty-pf')}</div>
   <div class="r3">${pTile('maglore','a/n_m_tb2')}${pTile('itzzy','a/v_iz_close2')}${pTile('bebe','a/n_b_conceito')}</div>
-  <div class="r1">${pTile('pa','a/j_pa_design','wide')}</div>
+  <div class="r1">${pTile('pa','a/v_pa_9411','wide')}</div>
   <div class="r3">${pTile('zelia','a/ze_18_046.webp')}${pTile('itallo','a/j_dorinana')}${pTile('bossa-nova','a/v_bn_lancamento')}</div>
   <div class="r1">${pTile('goya','a/n_g_pilates','wide')}</div>
 </section>
 <section class="mag" style="${PC('bebe')}">
   <div class="tp">
-    <div><div class="k" style="margin-bottom:3vh">LOCO Records</div><h2 class="ttl big rv"><b>Bebé</b>Ano do Cavalo</h2></div>
+    <div><div class="k" style="margin-bottom:3vh">LOCO Records</div><h2 class="ttl big rv"><b>Bebé</b>${tx(bb.sub)}</h2></div>
     <div class="row2">
       <div class="cols rv"><p>${tx(D.loco)}</p><p>${tx(bb.blocks[0])}</p></div>
       <a class="ins rv" href="#bebe" data-par=".05">${vid('a/n_b_cavalo')}</a>
@@ -839,13 +840,13 @@ function home(){const t=T(),h=H(),pt=L==='pt';
   <a class="ph duo" href="#bebe" style="--c:${bb.ink}">${img('a/n_st_conc_9.webp','Bebé','data-par=".04"')}<span class="pc">Bebé · Conceito</span></a>
 </section>
 <section class="songs tex" style="${PC('bebe')}">
-  <div class="hd2"><h2 class="big rv">${pt?'1 música<br>1 look':'1 song<br>1 look'}</h2><a class="stamp" href="#bebe"><i></i><span>Bebé</span></a></div>
+  <div class="hd2"><h2 class="big rv">${pt?'a música<br>ao vivo':'music<br>played live'}</h2><a class="stamp" href="#bebe"><i></i><span>Bebé</span></a></div>
   <div class="g">${[['a/n_b_ceu','Compartilhando o céu'],['a/n_b_dissol','Dissolução'],['a/n_b_semter','Sem ter que me explicar'],['a/n_b_evapora','Evapora lágrima']].map(([v,n])=>`<figure class="rv"><a href="#bebe"><div class="m">${vid(v)}</div><figcaption>${n}</figcaption></a></figure>`).join('')}</div>
 </section>
 <section class="sp tex" style="${PC('maglore')}">
   <div class="sp-t">
-    <div><div class="k" style="margin-bottom:3vh">LOCO Records</div><h2 class="ttl big rv"><b>Maglore</b>Fluxo Natural</h2></div>
-    <p class="read rv">${tx(mg.blocks[0])}</p>
+    <div><div class="k" style="margin-bottom:3vh">LOCO Records</div><h2 class="ttl big rv"><b>Maglore</b>${tx(mg.sub)}</h2></div>
+    <p class="read rv">${tx(mg.intro)}</p>
     <a class="stamp" href="#maglore"><i></i><span>${h.ver}</span></a>
   </div>
   <div class="sp-m"><a href="#maglore" class="v1 rv" data-par=".05">${vid('a/n_m_tb1')}</a><a href="#maglore" class="v2 rv" data-par="-.04">${vid('a/n_m_tb3')}</a></div>
@@ -859,7 +860,7 @@ function home(){const t=T(),h=H(),pt=L==='pt';
 <section class="sp rev tex" style="${PC('itzzy')}">
   <div class="sp-m"><a href="#itzzy" class="ph1 duo rv" style="--c:${iz.ink}" data-par=".04">${img('a/iz_22351.webp','ITZZY')}</a><a href="#itzzy" class="v2 rv" data-par="-.05">${vid('a/v_iz_aneis')}</a></div>
   <div class="sp-t">
-    <div><div class="k" style="margin-bottom:3vh">${tx(iz.cat)}</div><h2 class="ttl big rv"><b>ITZZY</b>Flower Flirt</h2></div>
+    <div><div class="k" style="margin-bottom:3vh">${tx(iz.cat)}</div><h2 class="ttl big rv"><b>ITZZY</b></h2></div>
     <p class="read rv">${tx(iz.blocks[0])}</p>
     <a class="stamp" href="#itzzy"><i></i><span>${h.ver}</span></a>
   </div>

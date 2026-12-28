@@ -101,6 +101,8 @@ window.PSIU = {
       year: "2026",
       cover: "a/mg_capa.webp", thumb: "a/n_m_tb2.webp", hero: "a/n_m_tb2", tri: ["a/n_m_tb1", "a/n_m_tb2", "a/n_m_tb1"],
       deck: "loco",
+      intro: { pt: "Fluxo Natural, sexto álbum de estúdio da Maglore, lançado pela LOCO Records em 14 de agosto de 2026.",
+               en: "Fluxo Natural, Maglore's sixth studio album, released by LOCO Records on 14 August 2026." },
       did: {
         pt: ["peças gráficas em vídeo", "produção audiovisual da audição de lançamento do disco “Fluxo Natural”", "tráfego pago"],
         en: ["graphic pieces in video", "film production for the launch listening session of the album “Fluxo Natural”", "paid traffic"]
@@ -200,8 +202,7 @@ window.PSIU = {
           en: "To build the couple's universe and the scale of the event, we developed prints from scratch that ran through many elements of the party." },
         { t: "pair", a: "a/pa_21_069.webp", b: "a/pa_21_070.webp" },
         { t: "text", pt: "A cliente respira arte em forma de decoração para festas e eventos, trazendo um trabalho autoral, sustentável e singular para cada projeto. Uma maestria que mostramos ao mundo com sensibilidade.",
-          en: "The client breathes art in the form of decoration for parties and events, bringing authorial, sustainable and singular work to each project. A mastery we show the world with sensitivity." },
-        { t: "video", src: "a/v_pa_9411", w: "full" }
+          en: "The client breathes art in the form of decoration for parties and events, bringing authorial, sustainable and singular work to each project. A mastery we show the world with sensitivity." }
       ],
       credits: []
     },
